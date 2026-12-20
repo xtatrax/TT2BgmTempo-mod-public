@@ -1,0 +1,13 @@
+# Keep game files, binaries, captures and local notes out of the public tree.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/LICENSE.md
+!/build.sh
+!/test.sh
+!/src/
+!/src/*.cs
+!/tests/
+!/tests/*.cs
