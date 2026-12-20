@@ -1,6 +1,9 @@
 # TT2 BGM Tempo
 
-**実験版 0.2.3**　｜　Lobotomy Corporation 用の非公式MOD　｜　作者 xtatrax
+**実験版 0.2.3**　｜　Lobotomy Corporation 用の非公式MOD　
+ - 作者 xtatrax
+ - prompter  xtatrax
+ - generator chatgpt-cedex 
 
 管理中にTT2の速度を変えると、対応するBGMも **等速・1.5倍・2倍** に切り替わります。音程を保つために音声の長さを調整します。効果音・セリフやゲームの進行速度は変更しません。
 
