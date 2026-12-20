@@ -11,3 +11,6 @@
 !/src/*.cs
 !/tests/
 !/tests/*.cs
+
+# Local release attachments
+/.dst/
